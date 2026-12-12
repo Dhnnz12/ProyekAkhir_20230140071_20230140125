@@ -12,4 +12,4 @@
 ## Catatan Penyimpanan
 Berkas CSV mentah tidak diunggah ke GitHub karena melebihi batas ukuran berkas 100 MB. Sebagai gantinya, folder ini menyertakan:
 1. `sample_100_rows.csv` — 100 baris pertama untuk verifikasi skema 24 kolom.
-2. `export_tableau/` — 12 berkas CSV teragregasi hasil eksekusi PySpark yang digunakan langsung oleh Tableau (`docs/tableau das.twbx`).
+2. `Dashboard/` — 12 berkas CSV teragregasi hasil eksekusi PySpark yang digunakan langsung oleh Tableau.
