@@ -1,0 +1,5 @@
+Kelompok_Fitur,Akurasi,F1 makro,Presisi makro,Recall makro,AUC makro (OvR)
+A. nominal + waktu,0.3282,0.2292,0.2791,0.2669,0.8217
+B. A + jarak,0.3278,0.2279,0.2902,0.2661,0.8215
+"C. B + profil (usia, kota, gender, state)",0.3693,0.2845,0.4148,0.325,0.862
+D. C + fitur historis (Final),0.3884,0.3198,0.4084,0.3581,0.8694

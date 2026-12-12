@@ -1,0 +1,4 @@
+Model,Best_Params
+Logistic Regression,"maxIter=50, StandardScaler=True"
+Random Forest,"numTrees=40, maxDepth=14"
+Decision Tree,"maxDepth=12, minInst=1"
