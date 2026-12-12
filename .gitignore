@@ -1,6 +1,0 @@
-# Abaikan dataset mentah (>100 MB) & artefak sementara
-credit_card_transactions_1.csv
-*.zip
-.ipynb_checkpoints/
-__pycache__/
-model_terbaik_final/
