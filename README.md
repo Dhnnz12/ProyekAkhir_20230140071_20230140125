@@ -35,7 +35,7 @@ Lingkungan utama yang digunakan adalah **Google Colab (Python 3)** dengan pustak
 - `numpy`
 - `pandas`
 - `matplotlib`
-- **Visualisasi:** Tableau Public / Desktop (versi `2026.3.1` untuk membuka `docs/tableau das.twbx`)
+- **Visualisasi:** Tableau Public / Desktop (menggunakan 12 CSV agregasi pada folder `Dashboard/`)
 
 ---
 
@@ -43,10 +43,9 @@ Lingkungan utama yang digunakan adalah **Google Colab (Python 3)** dengan pustak
 1. Buka Google Colab (`https://colab.research.google.com`) dan unggah notebook `notebooks/Klasifikasi_Kategori_Transaksi_Kartu_Kredit_Spark.ipynb`.
 2. Pastikan `credit_card_transactions_1.csv` sudah berada di `/content/drive/MyDrive/credit_card_transactions_1.csv`.
 3. Pada sel konfigurasi (Bagian 1), biarkan `DATA_SOURCE = "drive"`, `USE_HIST_FEATURES = True`, `RUN_ABLATION = True`, dan `RUN_TUNING = False` (sesuai hasil laporan).
-   *(Opsional: ubah `DATA_SOURCE = "hdfs"` bila ingin menjalankan sel 1b Hadoop 3.4.1 single-node di Colab).*
 4. Jalankan seluruh sel secara berurutan (**Runtime → Run all**) dan beri izin akses Google Drive saat diminta.
 5. Di akhir eksekusi (Bagian 11), notebook akan otomatis mengunduh `export_tableau.zip` (12 berkas CSV agregasi) serta menyimpan `hasil_evaluasi_final.csv`, `kinerja_per_kategori_final.csv`, dan folder model `model_terbaik_final/`.
-6. Buka `docs/tableau das.twbx` di Tableau Desktop/Public untuk menelusuri 3 dashboard interaktif (*Profil Data*, *Evaluasi Model*, dan *Analisis Kesalahan*).
+6. Buka 12 CSV hasil ekspor (tersedia juga di folder `Dashboard/`) di Tableau Desktop/Public untuk menelusuri 3 dashboard interaktif (*Profil Data*, *Evaluasi Model*, dan *Analisis Kesalahan*).
 
 ---
 
@@ -65,20 +64,21 @@ Lingkungan utama yang digunakan adalah **Google Colab (Python 3)** dengan pustak
 ProyekAkhir_20230140071_20230140125/
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── notebooks/
 │   └── Klasifikasi_Kategori_Transaksi_Kartu_Kredit_Spark.ipynb
+├── Dashboard/                           # 12 CSV agregasi hasil Spark untuk Tableau
 ├── data/
 │   ├── sources.md
-│   ├── sample_100_rows.csv
-│   └── export_tableau/                  # 12 CSV agregasi hasil Spark untuk Tableau
+│   └── sample_100_rows.csv
 ├── models/
 │   └── README.md                        # Ringkasan parameter & catatan artefak model Colab
 └── docs/
-    ├── ProyekAkhir_20230140071_20230140125_Laporan.pdf
-    ├── Proposal_Revisi.pdf
-    ├── tableau das.twbx
-    ├── fig_arsitektur_final.png
-    ├── fig_ablasi_final.png
-    └── fig_bin_amt_final.png
+    ├── fig_arsitektur_final.png         # Diagram arsitektur pipeline
+    ├── fig_ablasi_final.png             # Grafik uji ablasi 4 kelompok fitur
+    ├── colab_eda_4panel.png
+    ├── colab_viz1_perbandingan_model.png
+    ├── colab_viz2_confusion_matrix.png
+    ├── colab_viz3_kinerja_per_kategori.png
+    ├── colab_viz4_feature_importance.png
+    └── colab_viz5_top10_kesalahan.png
 ```
