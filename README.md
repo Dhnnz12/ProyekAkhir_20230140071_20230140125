@@ -21,11 +21,11 @@ Fitur masukan terdiri atas **17 fitur numerik** (11 fitur nominal, waktu siklik,
 - **Tautan:** https://www.kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset
 - **Lisensi:** Apache 2.0 License
 - **Generator Asal:** Data simulasi (sintetis) pihak ketiga dari generator terbuka *Sparkov Data Generation* karya Brandon Harris (https://github.com/namebrandon/Sparkov_Data_Generation), bukan data riil nasabah perbankan.
-- **Berkas:** `credit_card_transactions_1.csv` (`354.147.665` byte / `337,74 MiB`, `1.296.675` baris, `24` kolom, periode `2019-01-01 00:00:18` s.d. `2020-06-21 12:13:37`).
+- **Berkas:** `credit_card_transactions.csv` (`354.147.665` byte / `337,74 MiB`, `1.296.675` baris, `24` kolom, periode `2019-01-01 00:00:18` s.d. `2020-06-21 12:13:37`).
 
 **Cara Mendapatkan Data:**
-1. Unduh berkas `credit_card_transactions_1.csv` dari tautan Kaggle di atas.
-2. Unggah berkas tersebut ke Google Drive pada lokasi `/MyDrive/credit_card_transactions_1.csv` (berkas mentah tidak disertakan di repositori ini karena melebihi batas ukuran GitHub 100 MB; contoh 100 baris pertama tersedia di `data/sample_100_rows.csv`).
+1. Unduh berkas `credit_card_transactions.csv` dari tautan Kaggle di atas.
+2. Unggah berkas tersebut ke Google Drive pada lokasi `/MyDrive/credit_card_transactions.csv` (berkas mentah tidak disertakan di repositori ini karena melebihi batas ukuran GitHub 100 MB; contoh 100 baris pertama tersedia di `data/sample_100_rows.csv`).
 
 ---
 
@@ -41,7 +41,7 @@ Lingkungan utama yang digunakan adalah **Google Colab (Python 3)** dengan pustak
 
 ## 4. Langkah Menjalankan (*Step by Step*)
 1. Buka Google Colab (`https://colab.research.google.com`) dan unggah notebook `notebooks/Klasifikasi_Kategori_Transaksi_Kartu_Kredit_Spark.ipynb`.
-2. Pastikan `credit_card_transactions_1.csv` sudah berada di `/content/drive/MyDrive/credit_card_transactions_1.csv`.
+2. Pastikan `credit_card_transactions.csv` sudah berada di `/content/drive/MyDrive/credit_card_transactions.csv`.
 3. Pada sel konfigurasi (Bagian 1), biarkan `DATA_SOURCE = "drive"`, `USE_HIST_FEATURES = True`, `RUN_ABLATION = True`, dan `RUN_TUNING = False` (sesuai hasil laporan).
 4. Jalankan seluruh sel secara berurutan (**Runtime → Run all**) dan beri izin akses Google Drive saat diminta.
 5. Di akhir eksekusi (Bagian 11), notebook akan otomatis mengunduh `export_tableau.zip` (12 berkas CSV agregasi) serta menyimpan `hasil_evaluasi_final.csv`, `kinerja_per_kategori_final.csv`, dan folder model `model_terbaik_final/`.
